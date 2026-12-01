@@ -100,14 +100,18 @@ p {
 
 /* Typography */
 
+.logo {
+    font-size: larger;
+    font-weight: 800;
+}
+
 h1 {
     font-size: 3em;
     font-weight: 800;
 }
 
-.logo {
-    font-size: larger;
-    font-weight: 800;
+#filter-heading {
+    font-weight: 700;
 }
 
 /* Custom premium scrollbar */
@@ -341,7 +345,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
 .content-grid {
     --padding-inline: calc(var(--spacing) * 6);
-    --content-max-width: 75rem;
+    --content-max-width: var(--page-width);
     --breakout-max-width: 85rem;
 
     --breakout-size: calc((var(--breakout-max-width) - var(--content-max-width)) / 2);
@@ -365,6 +369,44 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
     display: grid;
     grid-template-columns: inherit;
+}
+
+main {
+    row-gap: calc(var(--spacing) * 12);
+}
+
+/* Filter */
+
+.filter {
+    background-color: var(--purple-100);
+    padding-block: calc(var(--spacing) * 8);
+    gap: calc(var(--spacing) * 4);
+}
+
+.filter__form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: calc(var(--spacing) * 4);
+    align-items: end;
+}
+
+.field {
+    display: grid;
+    gap: var(--spacing);
+}
+
+.field label {
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.field input, .field select {
+    width: 100%;
+    padding: calc(var(--spacing) * 2) calc((var(--spacing) * 3));
+    background-color: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 0.2rem;
+    font-size: 0.75rem;
 }
 
 

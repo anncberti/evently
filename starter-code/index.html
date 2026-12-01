@@ -65,7 +65,7 @@
 
 
     <!-- Main content -->
-    <main class="wrapper">
+    <main id="main" class="content-grid">
         <div class="hero__section">
             <div class="hero-text">
                 <span class="badge">Upptäck. Upplev. Minns.</span>
@@ -84,6 +84,37 @@
                 <img src="https://picsum.photos/1000/1000" alt="" style="grid-area: picture-3">
             </div>
         </div>
+
+
+        <section class="filter full-width" aria-labelledby="filter-heading">
+            <h2 id="filter-heading">Hitta rätt evenemang</h2>
+
+            <form class="filter__form" action="#">
+                <div class="field">
+                    <label for="keyword">Sökord</label>
+                    <input type="search" id="keyword" name="keyword" placeholder="Sök på r.ex konsert, yoga...">
+                </div>
+
+                <div class="field">
+                    <label for="category">Kategori</label>
+                    <select id="category" name="category">
+                        <option value="market">Alla kategorier</option>
+                        <option value="market">Marknad</option>
+                        <option value="sports">Sport</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="family">Familj</option>
+                        <option value="concert">Konsert</option>
+                    </select>
+                </div>
+                
+                <div class="field">
+                    <label for="date">Datum</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <button class="btn btn--primary">Sök evenemang</button>
+            </form>
+        </section>
 
         <div>
             <!-- SVGs -->
