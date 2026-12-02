@@ -558,8 +558,73 @@ main {
     gap: calc(var(--spacing) * 4);
 }
 
-.bottom_banner {
-    background-color: var(--emerald-100);
+/* Features sections (bottom-banner) */
+.features_section {
+    background-color: var(--mint-50);
+    padding: 3.5rem 1.5rem;
+}
+
+.features-grid {
+    list-style: none;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+/* The circle container behind SVG */
+.feature-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--mint-200);
+
+    /* Centers the SVG in the circle */
+    display: grid;
+    place-items: center;
+}
+
+.feature-icon svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+}
+
+.feature-title {
+    font-size: var(--font-size-m);
+    font-weight: 700;
+}
+
+.feature-text {
+    max-width: 30ch;
+}
+
+.feature-text p {
+    color: var(--gray-600);
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+}
+
+@media (min-width: 60rem) {
+    .feature-item {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+        gap: 1rem;
+    }
+
+    .feature-text {
+        max-width: none;
+    }
 }
 
 /* Screen-reader utility (Visually Hidden) */
