@@ -558,6 +558,10 @@ main {
     gap: calc(var(--spacing) * 4);
 }
 
+.bottom_banner {
+    background-color: var(--emerald-100);
+}
+
 /* Screen-reader utility (Visually Hidden) */
 .visually-hidden {
     position: absolute;
