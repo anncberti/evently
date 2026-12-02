@@ -33,12 +33,35 @@
     --blue-100: oklch(92.8% 0.05 250);
     --blue-800: oklch(45% 0.20 260);
 
+    /* box-shadow */
+    --box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
     /* Spacing */
     --spacing: 0.25rem;
+    --card-spacing: 0.25rem;
 
     /* layout */
     --page-width: 60rem;
     --hero-size: 15rem;
+
+    /* corner radius */
+    --corner-radius-sm: 4px;
+    --corner-radius-m: calc(var(--corner-radius-sm) * 2);
+    --corner-radius-l: calc(var(--corner-radius-m) * 2);
+    --card-radius: 4px;
+
+    /* typography */
+    --font-size-sm: 0.75rem;
+    --font-size-m: 1rem;
+    --font-size-l: 3rem;
+
+    --badge-font-size: var(--font-size-sm);
+    
+    --tertiary-button-font: var(--font-size-sm);
+    --tertiary
+
+   
+
 }
 
 
@@ -110,8 +133,24 @@ h1 {
     font-weight: 800;
 }
 
-#filter-heading {
+h2 {
+    font-size: 1.5em;
     font-weight: 700;
+}
+
+#filter-heading {
+    font-size: 1em;
+    font-weight: 700;
+}
+
+.card__title {
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+.card-location, .card_date {
+    font-size: 0.75em;
+    color: var(--gray-600);
 }
 
 /* Custom premium scrollbar */
@@ -235,6 +274,25 @@ h1 {
     background: none;
 }
 
+.btn--tertiary {
+    font-size: var(--tertiary-button-font);
+    font-weight: 600;
+    color: var(--purple-600);
+    cursor: pointer;
+}
+
+.btn--tertiary::after {
+    content: "\2192" / "";
+    display: inline-block;
+    margin-left: var(--spacing);
+    tansition: transform 150ms ease;
+}
+
+/* animation: nudges arrow to right */
+.btn--tertiary:hover::after {
+    transform: translateX(var(--spacing));
+}
+
 /* Hamburger is hidden on desktop */
 .menu-toggle {
     display: none;
@@ -264,15 +322,36 @@ body {
     margin: auto;
 }
 
+/* Badges */
 .badge {
-    background-color: var(--purple-100);
-    color: var(--purple-600);
+    --badge-bg: var(--purple-100);
+    --badge-color: var(--purple-600);
+
     display: inline-block;
     width: fit-content;
-    padding: var(--spacing);
-    font-weight: bold;
-    border-radius: 4px;
-    padding: 4px 12px;
+    padding: var(--spacing) calc(var(--spacing) * 2);
+    background-color: var(--badge-bg);
+    color: var(--badge-color);
+    font-size: var(--badge-font-size);
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: var(--corner-radius-sm);
+}
+
+.badge--market {
+    --badge-bg: var(--emerald-100); --badge-color: var(--emerald-800); 
+}
+
+.badge--workshop {
+    --badge-bg: var(--orange-100); --badge-color: var(--orange-800);
+}
+
+.badge--family {
+    --badge-bg: var(--pink-100); --badge-color: var(--pink-800);
+}
+
+.badge--sport {
+    --badge-bg: var(--blue-100); --badge-color: var(--blue-800);
 }
 
 .hero__section {
@@ -409,6 +488,75 @@ main {
     font-size: 0.75rem;
 }
 
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: calc(var(--spacing) * 3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing);
+    border: 1px solid var(--gray-100);
+    background: var(--white);
+    box-shadow: var(--box-shadow);
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    padding: 0;
+}
+
+.card__media {
+    position: relative;
+}
+
+.card__media img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.card__favorite {
+    position: absolute;
+    top: calc(var(--spacing) * 3);
+    right: calc(var(--spacing) * 3);
+
+    background: none;
+    border: 0;
+    color: var(--white);
+    cursor: pointer;
+    filter: drop-shadow(0 1px 2px rgb(0 0 0 / .5))
+}
+
+.card_content {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 3);
+    padding: 1rem;
+}
+
+.badge_location {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-region {
+    display: grid;
+    gap: calc(var(--spacing) * 4);
+}
 
 /* Screen-reader utility (Visually Hidden) */
 .visually-hidden {
