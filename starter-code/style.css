@@ -58,7 +58,7 @@
     --badge-font-size: var(--font-size-sm);
     
     --tertiary-button-font: var(--font-size-sm);
-    --tertiary
+
 
    
 
@@ -285,7 +285,7 @@ h2 {
     content: "\2192" / "";
     display: inline-block;
     margin-left: var(--spacing);
-    tansition: transform 150ms ease;
+    transition: transform 150ms ease;
 }
 
 /* animation: nudges arrow to right */
