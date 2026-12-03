@@ -251,7 +251,7 @@ h2 {
 /* Reusable button */
 .btn {
     display: inline-block;
-    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 6);
     border-radius: 0.2rem;
     font-size: 0.875rem;
     font-weight: 600;
@@ -459,7 +459,8 @@ main {
 .filter {
     background-color: var(--purple-100);
     padding-block: calc(var(--spacing) * 8);
-    gap: calc(var(--spacing) * 4);
+    row-gap: calc(var(--spacing) * 4);
+    
 }
 
 .filter__form {
@@ -678,7 +679,6 @@ footer {
 }
 
 .footer-logo-text {
-    display: inline-block;
     font-weight: 800;
 }
 
@@ -734,7 +734,7 @@ footer {
     
 }
 
-@media (max-width: 60rem) {
+@media (max-width: 40rem) {
     .footer-grid {
         grid-template-columns: 1fr 1fr;
 
