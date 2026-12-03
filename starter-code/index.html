@@ -17,7 +17,7 @@
 <body>
 
     <!-- Skip link -->
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main">Hoppa till huvudinnehåll</a>
     
     <!-- Header -->
     <header class="header content-grid">
@@ -31,7 +31,7 @@
                 <span class="logo__text">Evently</span>
             </a>
 
-            <nav class="nav" aria-label="Main navigation">
+            <nav class="nav" aria-label="Huvudnavigering">
                 <ul class="nav__list">
                     <li><a class="nav__link" href="#" aria-current="page">Hem</a></li>
                     <li><a class="nav__link" href="#">Evenemang</a></li>
@@ -49,7 +49,7 @@
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
                 </button>
-                <button class="btn btn--primary" href="#">Skapa konto</button>
+                <a class="btn btn--primary" href="#">Skapa konto</a>
 
                 <button class="icon-button menu-toggle" type="button" aria-label="Meny" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -66,15 +66,15 @@
 
     <!-- Main content -->
     <main id="main" class="content-grid">
-        <article class="hero__section">
+        <section class="hero__section">
             <div class="hero-text">
                 <span class="badge">Upptäck. Upplev. Minns.</span>
 
                 <h1>Hitta lokala evenemang du kommer älska</h1>
                 <p class="hero-intro">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
                 <div class="hero-buttons">
-                    <button class="btn btn--primary">Utforska evenemang</button>
-                    <button class="btn btn--secondary">Se helgens tips</button>
+                    <a class="btn btn--primary" href="#">Utforska evenemang</a>
+                    <a class="btn btn--secondary" href="#">Se helgens tips</a>
                 </div>
             </div>
 
@@ -83,27 +83,27 @@
                 <img src="https://picsum.photos/1000/1000" alt="" style="grid-area: picture-2">
                 <img src="https://picsum.photos/1000/1000" alt="" style="grid-area: picture-3">
             </div>
-        </article>
+        </section>
 
 
-        <section class="filter full-width" aria-labelledby="filter-heading">
+        <section class="filter full-width">
             <h2 id="filter-heading">Hitta rätt evenemang</h2>
 
-            <form class="filter__form" action="#">
+            <form class="filter__form" role="search" aria-labelledby="filter-heading" action="#">
                 <div class="field">
                     <label for="keyword">Sökord</label>
-                    <input type="search" id="keyword" name="keyword" placeholder="Sök på r.ex konsert, yoga...">
+                    <input type="search" id="keyword" name="keyword" placeholder="Sök på t.ex konsert, yoga...">
                 </div>
 
                 <div class="field">
                     <label for="category">Kategori</label>
                     <select id="category" name="category">
-                        <option value="market">Alla kategorier</option>
+                        <option value="all">Alla kategorier</option>
+                        <option value="concert">Konsert</option>
                         <option value="market">Marknad</option>
-                        <option value="sports">Sport</option>
                         <option value="workshop">Workshop</option>
                         <option value="family">Familj</option>
-                        <option value="concert">Konsert</option>
+                        <option value="sports">Sport</option>
                     </select>
                 </div>
                 
@@ -112,165 +112,171 @@
                     <input type="date" id="date" name="date">
                 </div>
 
-                <button class="btn btn--primary">Sök evenemang</button>
+                <button class="btn btn--primary" type="submit">Sök evenemang</button>
             </form>
         </section>
 
-        <section class="card-region">
+        <section class="card-region" aria-labelledby="popular-heading">
             <div class="section_header">
-                <h2>Populära evenemang</h2>
-                <span class="btn--tertiary">Se alla evenemang</span>
+                <h2 id="popular-heading">Populära evenemang</h2>
+                <a class="btn--tertiary" href="#">Se alla evenemang</a>
             </div>
-            <div>
-                <ul class="cards">
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
 
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
+            <ul class="cards">
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
+
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge">Konsert</span>
+                            <time class="card_date" datetime="2027-05-24">24 maj</time>
                         </div>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Indie Night med Nova Sun</a>
+                        </h3>
+                        <p class="card-location">Pustervik, Göteborg</p>
+                    </div>
+                </li>
 
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge">Konsert</span>
-                                <time class="card_date" datetime="2027-05-24">24 maj</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
+
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Vårmarknad i Slottsskogen som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge badge--market">Marknad</span>
+                            <time class="card_date" datetime="2027-05-25">25 maj</time>
                         </div>
-                    </li>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Vårmarknad i Slottsskogen</a>
+                        </h3>
+                        <p class="card-location">Slottsskogen, Göteborg</p>
+                    </div>
+                </li>
 
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
 
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Keramikkurs för nybörjare som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge badge--workshop">Workshop</span>
+                            <time class="card_date" datetime="2027-05-27">27 maj</time>
                         </div>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Keramikkurs för nybörjare</a>
+                        </h3>
+                        <p class="card-location">Studio Lera, Göteborg</p>
+                    </div>
+                </li>
 
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge badge--market">Marknad</span>
-                                <time class="card_date" datetime="2027-05-25">25 maj</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
+
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Barnteater: Den lilla sjöjungfrun som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge badge--family">Familj</span>
+                            <time class="card_date" datetime="2027-05-31">31 maj</time>
                         </div>
-                    </li>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Barnteater: Den lilla sjöjungfrun</a>
+                        </h3>
+                        <p class="card-location">Folkteatern, Göteborg</p>
+                    </div>
+                </li>
 
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
 
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Morgonlöpning & frukost som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge badge--sport">Sport</span>
+                            <time class="card_date" datetime="2027-06-01">1 juni</time>
                         </div>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Morgonlöpning & frukost</a>
+                        </h3>
+                        <p class="card-location">Slottsskogen, Göteborg</p>
+                    </div>
+                </li>
 
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge badge--workshop">Workshop</span>
-                                <time class="card_date" datetime="2027-05-27">27 maj</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
+                <li class="card">
+                    <div class="card__media">
+                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
+
+                        <button class="card__favorite" type="button" aria-pressed="false"
+                            aria-label="Spara Jazzkväll på Vasateatern som favorit" aria-pressed="false">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="card_content">
+                        <div class="badge_location">
+                            <span class="badge">Konsert</span>
+                            <time class="card_date" datetime="2027-06-03">3 juni</time>
                         </div>
-                    </li>
-
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
-
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge badge--family">Familj</span>
-                                <time class="card_date" datetime="2027-05-31">31 maj</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
-                        </div>
-                    </li>
-
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
-
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge badge--sport">Sport</span>
-                                <time class="card_date" datetime="2027-06-01">1 juni</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
-                        </div>
-                    </li>
-
-                    <li class="card">
-                        <div class="card__media">
-                            <img src="https://picsum.photos/500/500">
-
-                            <button class="card__favorite" type="button" aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">path>
-                                </svg>
-                            </button>
-                        </div>
-
-                        <div class="card_content">
-                            <div class="badge_location">
-                                <span class="badge">Konsert</span>
-                                <time class="card_date" datetime="2027-06-03">3 juni</time>
-                            </div>
-                            <h3 class="card__title">
-                                <a class="card__link" href="#">Indie Night med Nova Sun</a>
-                            </h3>
-                            <p class="card-location">Pustervik, Göteborg</p>
-                        </div>
-                    </li>
-                </ul>
-            </div>
+                        <h3 class="card__title">
+                            <a class="card__link" href="#">Jazzkväll på Vasateatern</a>
+                        </h3>
+                        <p class="card-location">Vasateatern, Göteborg</p>
+                    </div>
+                </li>
+            </ul>
         </section>
 
-        <section class="features_section full-width">
+        <section class="features_section full-width" aria-labelledby="features-heading">
+            <h2 id="features-heading" class="visually-hidden">Därför Evently</h2>
             <ul class="features-grid">
                 <li class="feature-item">
                     <div class="feature-icon" aria-hidden="true">
@@ -376,7 +382,7 @@
             </div>
 
             <nav class="footer-nav" aria-labelledby="footer-heading-explore">
-                <h3 class="footer-heading" id="footer-heading-explore">Utforska</h3>
+                <h2 class="footer-heading" id="footer-heading-explore">Utforska</h2>
                 <ul class="footer-links">
                     <li><a href="#">Alla evenemang</a></li>
                     <li><a href="#">Kategorier</a></li>
@@ -386,7 +392,7 @@
             </nav>
 
             <nav class="footer-nav" aria-labelledby="footer-heading-about">
-                <h3 class="footer-heading" id="footer-heading-about">Om Evently</h3>
+                <h2 class="footer-heading" id="footer-heading-about">Om Evently</h2>
                 <ul class="footer-links">
                     <li><a href="#">Om oss</a></li>
                     <li><a href="#">För arrangörer</a></li>
@@ -396,10 +402,10 @@
             </nav>
 
             <div class="footer-contact">
-                <h3 class="footer-heading">Kontakt</h3>
+                <h2 class="footer-heading">Kontakt</h2>
                 <address class="contact-details">
-                    <a href="#">info@evently.se</a>
-                    <a href="#">031-123 45 67</a>
+                    <a href="mailto:info@evently.se">info@evently.se</a>
+                    <a href="tel:+46311234567">031-123 45 67</a>
                     <p class="contact-address">
                         Stora Badhusgatan 18<br>
                         411 21 Göteborg

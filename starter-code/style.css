@@ -722,6 +722,7 @@ footer {
 
 .footer-heading {
     color: var(--gray-300);
+    font-size: var(--font-size-sm);
     font-weight: 500;
     text-transform: uppercase;
 }
