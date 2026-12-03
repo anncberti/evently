@@ -627,6 +627,124 @@ main {
     }
 }
 
+footer {
+    background-color: var(--gray-950);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    grid-template-areas:
+    "footer-brand footer-explore footer-about footer-contact";
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.footer-brand{
+    grid-area: footer-brand;
+}
+
+.footer-explore {
+    grid-area: footer-explore;
+}
+
+.footer-about {
+    grid-area: footer-about;
+}
+
+.footer-contact {
+    grid-area: footer-contact;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 2);
+}
+
+.footer-logo a {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--spacing) 1.5);
+}
+
+.footer-logo svg {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-logo, .footer-logo-text {
+    color: var(--white);
+}
+
+.footer-logo-text {
+    display: inline-block;
+    font-weight: 800;
+}
+
+.footer-description {
+    color: var(--gray-300);
+}
+
+.social-links {
+    display: flex;
+    gap: calc(var(--spacing) * 4);
+}
+
+.social-link {
+    color: var(--gray-300);
+    border: 1px solid var(--gray-300);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    transition: color 150ms ease, border-color 150ms ease;
+    cursor: pointer;
+}
+
+.social-link:hover {
+    color: var(--gray-300);
+    border-color: var(--gray-300);
+    
+}
+
+.footer-description {
+    font-size: var(--font-size-sm);
+}
+
+.footer-nav, .footer-contact {
+    font-size: var(--font-size-sm);
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 2);
+}
+
+.footer-heading {
+    color: var(--gray-300);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.footer-links, .contact-details {
+    color: var(--gray-400);
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 2);
+    
+}
+
+@media (max-width: 60rem) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-areas: 
+        "footer-brand footer-brand"
+        "footer-explore footer-about"
+        "footer-contact .";
+    }
+}
+
 /* Screen-reader utility (Visually Hidden) */
 .visually-hidden {
     position: absolute;
