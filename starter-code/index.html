@@ -22,8 +22,9 @@
     <!-- Header -->
     <header class="header content-grid">
         <div class="header__inner">
+
             <a class="logo" href="#">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                <svg class="logo__icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
                 aria-hidden="true">
                 <path
                     d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
@@ -49,9 +50,9 @@
                         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                     </svg>
                 </button>
-                <a class="btn btn--primary" href="#">Skapa konto</a>
+                <a class="btn btn--primary header__cta" href="#">Skapa konto</a>
 
-                <button class="icon-button menu-toggle" type="button" aria-label="Meny" aria-expanded="false">
+                <button class="icon-button icon-button--menu" type="button" aria-label="Meny" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <line x1="4" y1="12" x2="20" y2="12"></line>
@@ -66,38 +67,38 @@
 
     <!-- Main content -->
     <main id="main" class="content-grid">
-        <section class="hero__section">
-            <div class="hero-text">
+        <section class="hero">
+            <div class="hero__text">
                 <span class="badge">Upptäck. Upplev. Minns.</span>
 
                 <h1>Hitta lokala evenemang du kommer älska</h1>
-                <p class="hero-intro">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
-                <div class="hero-buttons">
+                <p class="hero__intro">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
+                
+                <div class="hero__actions">
                     <a class="btn btn--primary" href="#">Utforska evenemang</a>
                     <a class="btn btn--secondary" href="#">Se helgens tips</a>
                 </div>
             </div>
 
             <div class="hero__bento">
-                <img src="https://picsum.photos/1000/1000" alt="">
-                <img src="https://picsum.photos/1000/1000" alt="">
-                <img src="https://picsum.photos/1000/1000" alt="">
+                <img class="hero__image hero__image--tall" src="https://picsum.photos/1000/1000" alt="">
+                <img class="hero__image" src="https://picsum.photos/1000/1000" alt="">
+                <img class="hero__image" src="https://picsum.photos/1000/1000" alt="">
             </div>
         </section>
 
-
         <section class="filter full-width">
-            <h2 id="filter-heading">Hitta rätt evenemang</h2>
+            <h2 class="filter__title" id="filter-heading">Hitta rätt evenemang</h2>
 
             <form class="filter__form" role="search" aria-labelledby="filter-heading" action="#">
                 <div class="field">
-                    <label for="keyword">Sökord</label>
-                    <input type="search" id="keyword" name="keyword" placeholder="Sök på t.ex konsert, yoga...">
+                    <label class="field__label" for="keyword">Sökord</label>
+                    <input class="field__control" type="search" id="keyword" name="keyword" placeholder="Sök på t.ex konsert, yoga...">
                 </div>
 
                 <div class="field">
-                    <label for="category">Kategori</label>
-                    <select id="category" name="category">
+                    <label class="field__label" for="category">Kategori</label>
+                    <select class="field__control" id="category" name="category">
                         <option value="all">Alla kategorier</option>
                         <option value="concert">Konsert</option>
                         <option value="market">Marknad</option>
@@ -108,178 +109,166 @@
                 </div>
                 
                 <div class="field">
-                    <label for="date">Datum</label>
-                    <input type="date" id="date" name="date">
+                    <label class="field__label" for="date">Datum</label>
+                    <input class="field__control" type="date" id="date" name="date">
                 </div>
 
                 <button class="btn btn--primary" type="submit">Sök evenemang</button>
             </form>
         </section>
 
-        <section class="card-region" aria-labelledby="popular-heading">
-            <div class="section_header">
+        <section class="events" aria-labelledby="popular-heading">
+            <div class="section-header">
                 <h2 id="popular-heading">Populära evenemang</h2>
-                <a class="btn--tertiary" href="#">Se alla evenemang</a>
+                <a class="link-arrow" href="#">Se alla evenemang</a>
             </div>
 
-            <ul class="cards">
+            <ul class="card-list">
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
-
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Indie Night med Nova Sun som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge">Konsert</span>
-                            <time class="card_date" datetime="2027-05-24">24 maj</time>
+                            <time class="card__date" datetime="2027-05-24">24 maj</time>
                         </div>
                         <h3 class="card__title">
                             <a class="card__link" href="#">Indie Night med Nova Sun</a>
                         </h3>
-                        <p class="card-location">Pustervik, Göteborg</p>
+                        <p class="card__location">Pustervik, Göteborg</p>
                     </div>
+
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Indie Night med Nova Sun som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
 
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
-
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Vårmarknad i Slottsskogen som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge badge--market">Marknad</span>
-                            <time class="card_date" datetime="2027-05-25">25 maj</time>
+                            <time class="card__date" datetime="2027-05-25">25 maj</time>
                         </div>
                         <h3 class="card__title">
                             <a class="card__link" href="#">Vårmarknad i Slottsskogen</a>
                         </h3>
-                        <p class="card-location">Slottsskogen, Göteborg</p>
+                        <p class="card__location">Slottsskogen, Göteborg</p>
                     </div>
+
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Vårmarknad i Slottsskogen som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
 
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
-
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Keramikkurs för nybörjare som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge badge--workshop">Workshop</span>
-                            <time class="card_date" datetime="2027-05-27">27 maj</time>
+                            <time class="card__date" datetime="2027-05-27">27 maj</time>
                         </div>
                         <h3 class="card__title">
                             <a class="card__link" href="#">Keramikkurs för nybörjare</a>
                         </h3>
-                        <p class="card-location">Studio Lera, Göteborg</p>
+                        <p class="card__location">Studio Lera, Göteborg</p>
                     </div>
+                        
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Keramikkurs för nybörjare som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
 
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
-
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Barnteater: Den lilla sjöjungfrun som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge badge--family">Familj</span>
-                            <time class="card_date" datetime="2027-05-31">31 maj</time>
+                            <time class="card__date" datetime="2027-05-31">31 maj</time>
                         </div>
                         <h3 class="card__title">
                             <a class="card__link" href="#">Barnteater: Den lilla sjöjungfrun</a>
                         </h3>
-                        <p class="card-location">Folkteatern, Göteborg</p>
+                        <p class="card__location">Folkteatern, Göteborg</p>
                     </div>
+                        
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Barnteater: Den lilla sjöjungfrun som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
 
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
 
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Morgonlöpning & frukost som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge badge--sport">Sport</span>
-                            <time class="card_date" datetime="2027-06-01">1 juni</time>
+                            <time class="card__date" datetime="2027-06-01">1 juni</time>
                         </div>
                         <h3 class="card__title">
-                            <a class="card__link" href="#">Morgonlöpning & frukost</a>
+                            <a class="card__link" href="#">Morgonlöpning &amp; frukost</a>
                         </h3>
-                        <p class="card-location">Slottsskogen, Göteborg</p>
+                        <p class="card__location">Slottsskogen, Göteborg</p>
                     </div>
+                        
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Morgonlöpning &amp; frukost som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
 
                 <li class="card">
-                    <div class="card__media">
-                        <img src="https://picsum.photos/500/500" alt="" loading="lazy">
-
-                        <button class="card__favorite" type="button" aria-pressed="false"
-                            aria-label="Spara Jazzkväll på Vasateatern som favorit" aria-pressed="false">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <div class="card_content">
-                        <div class="badge_location">
+                    <img class="card__image" src="https://picsum.photos/500/500" alt="" loading="lazy">
+                    
+                    <div class="card__content">
+                        <div class="card__meta">
                             <span class="badge">Konsert</span>
-                            <time class="card_date" datetime="2027-06-03">3 juni</time>
+                            <time class="card__date" datetime="2027-06-03">3 juni</time>
                         </div>
                         <h3 class="card__title">
                             <a class="card__link" href="#">Jazzkväll på Vasateatern</a>
                         </h3>
-                        <p class="card-location">Vasateatern, Göteborg</p>
+                        <p class="card__location">Vasateatern, Göteborg</p>
                     </div>
+                        
+                    <button class="card__favorite" type="button" aria-pressed="false"
+                        aria-label="Spara Jazzkväll på Vasateatern som favorit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
                 </li>
             </ul>
         </section>
 
-        <section class="features_section full-width" aria-labelledby="features-heading">
-            <h2 id="features-heading" class="visually-hidden">Därför Evently</h2>
-            <ul class="features-grid">
-                <li class="feature-item">
-                    <div class="feature-icon">
+        <section class="features full-width" aria-labelledby="features-heading">
+            <h2 class="visually-hidden" id="features-heading">Därför Evently</h2>
+            <ul class="features__list">
+                <li class="feature">
+                    <div class="feature__icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v2z">
@@ -287,15 +276,15 @@
                             <line x1="9" y1="5" x2="9" y2="19"></line>
                         </svg>
                     </div>
-                    <div class="feature-text">
-                        <h3 class="feature-title">Gratis &amp; prisvärt</h3>
-                        <p>Hitta massor av evenemang som är gratis eller snälla mot plånboken.</p>
+                    <div class="feature__body">
+                        <h3 class="feature__title">Gratis &amp; prisvärt</h3>
+                        <p class="feature__text">Hitta massor av evenemang som är gratis eller snälla mot plånboken.</p>
                     </div>
                 </li>
                 
-                <li class="feature-item">
-                    <div class="feature-icon">
-                        <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <li class="feature">
+                    <div class="feature__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path 
                                 d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2">
@@ -305,23 +294,23 @@
                             <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                         </svg>
                     </div>
-                    <div class="feature-text">
-                        <h3 class="feature-title">För alla åldrar</h3>
-                        <p>Aktiviteter för både stora och små - hitta något som passar hela familjen.</p>
+                    <div class="feature__body">
+                        <h3 class="feature__title">För alla åldrar</h3>
+                        <p class="feature__text">Aktiviteter för både stora och små - hitta något som passar hela familjen.</p>
                     </div>
                 </li>
 
-                <li class="feature-item">
-                    <div class="feature-icon">
-                        <svg class="m-1 text-emerald-800" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <li class="feature">
+                    <div class="feature__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                             <circle cx="12" cy="10" r="3"></circle>
                         </svg>
                     </div>
-                    <div class="feature-text">
-                        <h3 class="feature-title">Nära dig</h3>
-                        <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+                    <div class="feature__body">
+                        <h3 class="feature__title">Nära dig</h3>
+                        <p class="feature__text">Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
                     </div>
                 </li>
             </ul>
@@ -330,28 +319,26 @@
     </main>
 
     <!-- Footer -->
-    <footer class="content-grid">
+    <footer class="footer content-grid">
 
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <div class="footer-logo">
-                    <a href="#">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true">
-                        <path
-                            d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
-                        </svg>
-                        <span class="footer-logo-text">Evently</span>
-                    </a>
-                </div>
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a class="logo logo--footer" href="#">
+                    <svg class="logo__icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path
+                        d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
+                    </svg>
+                    <span class="logo__text">Evently</span>
+                </a>
                     
-                <p class="footer-description">
+                <p class="footer__description">
                     Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din vardag.
                 </p>
 
-                <ul class="social-links" aria-label="Sociala medier">
+                <ul class="social-list" aria-label="Sociala medier">
                     <li>
-                        <a class="social-link" href="#" aria-label="Evently på Instagram">
+                        <a class="social-list__link" href="#" aria-label="Evently på Instagram">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -361,7 +348,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="social-link" href="#" aria-label="Evently på Facebook">
+                        <a class="social-list__link" href="#" aria-label="Evently på Facebook">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
@@ -369,7 +356,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="social-link" href="#" aria-label="Evently på X (Twitter)">
+                        <a class="social-list__link" href="#" aria-label="Evently på X (Twitter)">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
@@ -381,9 +368,9 @@
                 </ul>
             </div>
 
-            <nav class="footer-nav" aria-labelledby="footer-heading-explore">
-                <h2 class="footer-heading" id="footer-heading-explore">Utforska</h2>
-                <ul class="footer-links">
+            <nav class="footer__column" aria-labelledby="footer-heading-explore">
+                <h2 class="footer__heading" id="footer-heading-explore">Utforska</h2>
+                <ul class="footer__links">
                     <li><a href="#">Alla evenemang</a></li>
                     <li><a href="#">Kategorier</a></li>
                     <li><a href="#">Helgens tips</a></li>
@@ -391,9 +378,9 @@
                 </ul>
             </nav>
 
-            <nav class="footer-nav" aria-labelledby="footer-heading-about">
-                <h2 class="footer-heading" id="footer-heading-about">Om Evently</h2>
-                <ul class="footer-links">
+            <nav class="footer__column" aria-labelledby="footer-heading-about">
+                <h2 class="footer__heading" id="footer-heading-about">Om Evently</h2>
+                <ul class="footer__links">
                     <li><a href="#">Om oss</a></li>
                     <li><a href="#">För arrangörer</a></li>
                     <li><a href="#">Vanliga frågor</a></li>
@@ -401,12 +388,12 @@
                 </ul>
             </nav>
 
-            <div class="footer-contact">
-                <h2 class="footer-heading">Kontakt</h2>
-                <address class="contact-details">
+            <div class="footer__column">
+                <h2 class="footer__heading">Kontakt</h2>
+                <address class="footer__address">
                     <a href="mailto:info@evently.se">info@evently.se</a>
                     <a href="tel:+46311234567">031-123 45 67</a>
-                    <p class="contact-address">
+                    <p>
                         Stora Badhusgatan 18<br>
                         411 21 Göteborg
                     </p>
