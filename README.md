@@ -100,7 +100,28 @@ Berätta i korthet:
 ---
 
 ## License & Attribution
-Code: My original contributions are licensed under the MIT License.
-Design & Educational Materials: This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license.
-See COPYRIGHT.md for details.
-Third-Party Materials: Third-party resources remain subject to their respective licenses and attribution requirements.
+
+**Code:** My original contributions are licensed under the MIT License (see
+`LICENSE`). These are: the CSS architecture and design tokens in `style.css`
+(spacing, colour, radius and typography tokens, BEM class naming, responsive
+layouts, component styles) and the restructured, accessibility-improved HTML
+in `index.html`.
+
+**Design & Educational Materials:** This project is based on an educational
+exercise by Lexicon. Designs, instructions, starter code, and assets owned by
+Lexicon are © Lexicon. All rights reserved. These materials are not covered
+by my chosen license. This includes the design images, the supplied page
+text, the starter CSS (colour variables, reset, scrollbar styling, the
+`content-grid` layout pattern and the `visually-hidden` utility) and the
+supplied SVG icons.
+See `COPYRIGHT.md` for details.
+
+**Third-Party Materials:** Third-party resources remain subject to their
+respective licenses and attribution requirements:
+- Fonts: Inter and Poppins, loaded from Google Fonts (SIL Open Font License 1.1)
+- Images: photos from [Picsum Photos](https://picsum.photos/), which serves
+  photographs from Unsplash
+- Layout pattern: the `content-grid` technique by Kevin Powell
+  (links in the `style.css` comments)
+- Icons: [confirm the source, e.g. Feather Icons (MIT), with the copyright
+  notice if it requires one]
